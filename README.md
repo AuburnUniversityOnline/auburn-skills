@@ -24,6 +24,11 @@ Generates Auburn University PowerPoint presentations using the official "NEW AUB
 ### `ada-transcript-docx`
 An all-in-one skill that converts a raw video transcript into an ADA 2025-compliant Word document using the Auburn Online / ADMH branded template. Applies all 10 ADA formatting rules (speaker labels, sound cues, audio descriptions, non-English language tagging, etc.) and outputs a finished, accessible `.docx`.
 
+### `brainstorming`
+A workflow skill that turns rough ideas into clear, written design documents through one-question-at-a-time dialogue. Auto-detects whether the work is a **code/technical project** (feature, script, agent, integration) or a **content/instructional project** (course, workshop, handout, campaign, new skill) and adapts its design template accordingly. Enforces a hard "design first, deliverable second" rule — no code, slides, Canvas pages, or documents get produced until you've reviewed and approved the design. Pairs naturally with `auburn-docx` and `auburn-pptx` for converting an approved design into a branded Word file or deck. Use it before starting any substantive build, write-up, or planning effort — even ones that feel "too simple to need a design."
+
+**Typical flow:** you describe the rough idea → the skill asks a handful of clarifying questions one at a time → proposes 2–3 alternative approaches with trade-offs → walks through the design in sections and confirms each one → outputs a markdown design doc you can save, share, or hand to another skill for implementation.
+
 ## Using these skills
 
 Each skill is distributed as a `.skill` file (a zip archive containing `SKILL.md` plus reference and asset files). The same archive works across multiple AI platforms — pick the one you use.
@@ -79,6 +84,7 @@ Most CLI assistants accept either a system prompt file or a project-level instru
 ├── auburn-docx.skill            # Auburn Word document template
 ├── auburn-pptx.skill            # Auburn PowerPoint template
 ├── ada-transcript-docx.skill    # ADA 2025 transcript generator
+├── brainstorming.skill          # Idea-to-design workflow (code or project mode)
 ├── CONTRIBUTING.md              # How to contribute a new skill
 └── README.md
 ```
